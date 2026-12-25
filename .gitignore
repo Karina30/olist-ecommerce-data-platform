@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local source and generated data (keep folder documentation)
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+*.parquet
+*.feather
+
+# Secrets and local environment configuration
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+*service_account*.json
+
+# Logs and temporary outputs
+*.log
+*.tmp

@@ -1,0 +1,21 @@
+-- TEMPLATE ONLY — DO NOT EXECUTE AS-IS.
+-- Replace every placeholder with actual run metadata after a successful run.
+-- Never insert null or invented counts into the audit table.
+--
+-- INSERT INTO `YOUR_GCP_PROJECT_ID.olist_pipeline_dev.etl_audit` (
+--   pipeline_name, source_table, run_id, start_timestamp, end_timestamp,
+--   records_processed, records_inserted, records_updated,
+--   execution_status, error_message
+-- )
+-- VALUES (
+--   'olist_orders_snapshot_incremental',
+--   'olist_raw.orders',
+--   '<actual_run_id>',
+--   TIMESTAMP('<actual_start_timestamp>'),
+--   TIMESTAMP('<actual_end_timestamp>'),
+--   <actual_records_processed>,
+--   <actual_records_inserted>,
+--   <actual_records_updated>,
+--   'SUCCESS',
+--   NULL
+-- );
